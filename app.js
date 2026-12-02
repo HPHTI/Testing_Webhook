@@ -22,7 +22,7 @@ app.use(express.json({
   verify: (req, res, buf) => { req.rawBody = buf; }
 }));
 
-// const VALOR_DE_PRUEBA = 'Testing';
+const VALOR_DE_PRUEBA = 'Testing';
 
 const port = process.env.PORT || 3000;
 const verifyToken = process.env.VERIFY_TOKEN || VALOR_DE_PRUEBA;
