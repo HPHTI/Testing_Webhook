@@ -148,7 +148,7 @@ app.get('/', (req, res) => {
 // POST: mensajes de Meta
 app.post('/', (req, res) => {
   const body = req.body;
-
+    console.log('User-Agent:', req.get('User-Agent'), '| Firma:', req.get('X-Hub-Signature-256') || 'NO LLEGO', 'Body:', JSON.stringify(body));
   // 1) Firma
   if (!firmaValida(req.get('X-Hub-Signature-256'), req.rawBody)) {
     console.warn('🚫 Peticion rechazada: firma X-Hub-Signature-256 ausente o invalida');
