@@ -25,8 +25,8 @@ app.use(express.json({
 const VALOR_DE_PRUEBA = 'Testing';
 
 const port = process.env.PORT || 3000;
-const verifyToken = process.env.VERIFY_TOKEN || VALOR_DE_PRUEBA;
-const appSecret = process.env.APP_SECRET || VALOR_DE_PRUEBA;
+const verifyToken = process.env.VERIFY_TOKEN;
+const appSecret = process.env.APP_SECRET;
 const targetUrl = process.env.TARGET_URL || 'https://ppa.tnghph.com.mx:222/Testing';
 const forwardTimeoutMs = Number(process.env.FORWARD_TIMEOUT_MS) || 30 * 60 * 1000;
 
