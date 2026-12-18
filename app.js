@@ -27,7 +27,7 @@ const VALOR_DE_PRUEBA = 'Testing';
 const port = process.env.PORT || 3000;
 const verifyToken = process.env.VERIFY_TOKEN;
 const appSecret = process.env.APP_SECRET;
-const targetUrl = process.env.TARGET_URL || 'https://ppa.tnghph.com.mx:222/Testing';
+const targetUrl = process.env.TARGET_URL || 'https://201.163.125.22/Testing';
 const forwardTimeoutMs = Number(process.env.FORWARD_TIMEOUT_MS) || 30 * 60 * 1000;
 
 // Ignora la validacion del certificado SOLO para el reenvio. Quitar cuando el servidor tenga un certificado valido.
